@@ -1,3 +1,4 @@
-# MIT-BWSI-CubeSat
+# Team 4 - Vyoma
 
-Members: Akhilesh Yannam, Samay Goyani, Sreevardhan Kondapalli, Gaurav Bondalapati, Satvik Shukla
+MIT BWSI CubeSat
+Team Members: Akhilesh Yannam, Samay Goyani, Sreevardhan Kondapalli, Gaurav Bondalapati, Satvik Shukla
